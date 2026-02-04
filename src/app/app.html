@@ -4,3 +4,8 @@
   <input [(ngModel)]="userName"/>
   <p>Hello {{userName}}</p>
 </div>
+
+@for (user of users; track user.email) {
+  <app-user-card [name]='user.name' [age]="user.age" [email]="user.email"></app-user-card>
+}
+
