@@ -1,4 +1,15 @@
-<h1>Hello world!</h1>
+<h1 [class.active]="isLoggedIn">Hello world!</h1>
+<div>
+  @if (isLoggedIn) {
+    <p>Welcome back, {{userName}}</p>
+    <button (click)="logout()">Logout</button>
+  }
+  @else {
+    <p>Please login!</p>
+    <button (click)="login()">Login</button>
+  }
+</div>
+
 <div>
   <label for="username">Your username: </label>
   <input [(ngModel)]="userName"/>

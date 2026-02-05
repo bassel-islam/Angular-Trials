@@ -11,10 +11,19 @@ import { UserCard } from "./user-card/user-card";
 })
 export class App {
   //protected readonly title = signal('my-first-app');
-  userName="";
+  userName="Guest";
   users=[
     {name:'John' ,age:22, email:'john@mail.com'},
     {name:'Jane' ,age:45, email:'jahe@mail.com'},
     {name:'Omar' ,age:13, email:'omar@mail.com'}
   ]
+  isLoggedIn=false
+  login(){
+    this.isLoggedIn=true
+    this.userName='John'
+  }
+  logout(){
+    this.isLoggedIn=false
+    this.userName='Guest'
+  }
 }
